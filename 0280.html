@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#152027">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./arena.webmanifest">
+<link rel="apple-touch-icon" href="./arena-192.png">
+<title>BeybladeX Arena</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{color-scheme:dark;background:#111a20;color:#f5f6f7;font:16px/1.55 system-ui,sans-serif}
+body{margin:0;min-height:100svh;padding:max(1.5rem,env(safe-area-inset-top)) 1.25rem max(1.5rem,env(safe-area-inset-bottom));display:grid;place-items:center}
+main{width:100%;max-width:28rem}
+header{display:flex;gap:1rem;align-items:center}
+header img{width:3.75rem;height:3.75rem;border-radius:.85rem}
+h1{font-size:1.65rem;letter-spacing:-.045em;margin:0}
+h2{font-size:1.15rem;margin:1.5rem 0 .7rem}
+p{color:#c4d1d6;margin:.6rem 0 1rem}
+.hero{width:100%;max-height:16rem;object-fit:contain;margin:1.5rem 0 .25rem}
+ol{margin:.7rem 0 1.5rem;padding-left:1.5rem}
+li{padding-left:.2rem;margin:.6rem 0;color:#d8e2e5}
+button,a.button{display:flex;align-items:center;justify-content:center;width:100%;min-height:3.15rem;border:1px solid #ff854d;background:#ff854d;color:#111a20;font:inherit;font-weight:700;text-decoration:none;padding:.7rem 1rem;border-radius:.6rem;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+progress{width:100%;height:.7rem;accent-color:#ff854d}
+#status{font-size:.94rem;min-height:1.5rem}
+.note{font-size:.88rem;color:#96aab4;margin-top:1.25rem}
+.secondary{border:1px solid #415762;background:transparent;color:#d8e2e5;margin-top:.8rem}
+:focus-visible{outline:3px solid #9fdbf3;outline-offset:4px}
+@media(max-height:650px){.hero{max-height:9rem;margin-top:.8rem}body{display:block}main{margin:auto}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="./arena-192.png" width="60" height="60" alt=""><h1>BeybladeX Arena</h1></header>
+<img class="hero" src="./assets/stadium-orbit.webp" width="960" height="960" alt="베이블레이드 익스트림 경기장">
+<section id="homeHelp" hidden>
+<h2>아이폰 홈 화면에 설치</h2>
+<ol>
+<li>Safari의 <strong>공유</strong> 버튼을 누르세요.</li>
+<li><strong>홈 화면에 추가</strong>를 선택하고, <strong>웹 앱으로 열기</strong>가 보이면 켜세요.</li>
+<li>추가된 <strong>BeybladeX</strong> 아이콘을 여세요.</li>
+</ol>
+<p>처음 한 번 게임을 저장하면 다음부터 인터넷 없이 실행됩니다.</p>
+</section>
+<section id="download" hidden>
+<h2 id="downloadTitle">게임을 저장하고 있습니다</h2>
+<p id="downloadHint">이 화면을 열어 두세요.</p>
+</section>
+<progress id="progress" value="0" max="1" aria-label="게임 저장 진행률" hidden></progress>
+<p id="status" role="status" aria-live="polite">실행 준비 중입니다.</p>
+<button id="save" type="button" disabled hidden>게임 저장</button>
+<a id="launch" class="button" href="./play.html" hidden>게임 시작</a>
+<p class="note" id="storageNote">기기에서 게임 데이터를 삭제한 경우 다시 저장하면 됩니다.</p>
+</main>
+<script src="./install.js" defer></script>
+</body>
+</html>
