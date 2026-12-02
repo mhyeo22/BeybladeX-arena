@@ -1,2 +1,14 @@
-# BeybladeX-arena
-BeybladeX Arena — offline home-screen game for iPhone and desktop.
+# BeybladeX Arena
+
+아이폰 홈 화면에 설치하고 오프라인으로 플레이하는 게임입니다.
+
+1. 설치 사이트를 Safari에서 엽니다.
+2. 공유 → 홈 화면에 추가를 선택합니다.
+3. 홈 화면의 BeybladeX 아이콘을 열고 첫 게임 데이터 저장이 끝날 때까지 기다립니다.
+4. 저장 후에는 인터넷 없이 게임을 실행할 수 있습니다.
+
+첫 저장에는 약 80 MiB의 다운로드가 필요합니다. 기기에서 웹앱 데이터를 삭제하면 다시 저장해야 합니다.
+
+이 저장소에는 배포용 게임 파일이 들어 있습니다. 원본 개발 프로젝트와 소스맵은 포함하지 않습니다.
+
+V30 · iPhone Home Screen edition
