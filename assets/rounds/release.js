@@ -1,1 +1,1 @@
-export const manifestDigest="443626bf0cba602ba799ba8c752d2437ca8b5aab1cf6d1bab8a2c1a4d6f00afd";
+export const manifestDigest="5a77a48f545d28e25c8c26ee195f6f6dc3592dc42a4b698db8418a2301059f95";
